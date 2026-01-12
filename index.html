@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meddour Khalida - Frontend Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      letter-spacing: 1px;
+      background-color: hsl(220, 20%, 7%);
+      color: hsl(210, 20%, 95%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Background gradient */
+    .bg-gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom right, hsl(220, 20%, 7%), hsl(220, 20%, 7%), hsl(220, 15%, 15%, 0.3));
+    }
+
+    /* Decorative glow */
+    .glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 600px;
+      height: 600px;
+      background: hsl(175, 70%, 50%, 0.05);
+      border-radius: 50%;
+      filter: blur(80px);
+    }
+
+    /* Content container */
+    .content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 1.5rem;
+      max-width: 48rem;
+      margin: 0 auto;
+    }
+
+    /* Name heading */
+    h1 {
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+      font-size: clamp(3rem, 8vw, 4.5rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, hsl(175, 70%, 60%) 0%, hsl(200, 80%, 65%) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+
+    /* Subtitle */
+    p {
+      font-size: clamp(1.125rem, 3vw, 1.5rem);
+      font-weight: 300;
+      line-height: 1.6;
+      color: hsl(215, 15%, 55%);
+      margin-bottom: 3rem;
+      opacity: 0;
+      animation: fadeInUp 0.8s ease-out 0.2s forwards;
+    }
+
+    /* Button container */
+    .btn-container {
+      opacity: 0;
+      animation: fadeInUp 0.8s ease-out 0.4s forwards;
+    }
+
+    /* CTA Button */
+    .btn {
+      position: relative;
+      display: inline-block;
+      padding: 1rem 2rem;
+      font-size: 1.125rem;
+      font-weight: 500;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: hsl(220, 20%, 7%);
+      background: linear-gradient(135deg, hsl(175, 70%, 50%) 0%, hsl(200, 80%, 55%) 100%);
+      border: none;
+      border-radius: 0.75rem;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 40px hsl(175, 70%, 50%, 0.3);
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, transparent 0%, hsl(0, 0%, 100%, 0.15) 50%, transparent 100%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .btn:hover::before {
+      opacity: 1;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  <div class="glow"></div>
+  
+  <main class="content">
+    <h1>Meddour Khalida</h1>
+    <p>Frontend Developer passionate about modern web interfaces</p>
+    <div class="btn-container">
+      <button class="btn">Voir mes projets</button>
+    </div>
+  </main>
+</body>
+</html>
